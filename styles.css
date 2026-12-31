@@ -1,9 +1,5 @@
-div{
-    color: blueviolet;
-}
-
-#maintext{
-    color:slateblue;
-    font-weight: bolder;
+h1{
+    color:hsl(225, 42%, 63%);
     font-size: 72px;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
 }
