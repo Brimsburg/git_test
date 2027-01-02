@@ -1,0 +1,41 @@
+*{
+  padding: 0px;
+  margin: 0px;
+  border: 0px;
+  border: 3px dashed royalblue;
+}
+
+div{
+  color: navy;
+  padding: 50px;
+  font-size: 20px;
+}
+
+.block-to-inline{
+  display: inline;
+  border: 5px dashed lightblue;
+  /* height: 200px; */
+}
+
+.block-to-inline-block{
+  display: inline-block;
+  border: 5px dashed lightblue;
+  height: 700px;
+  width: 50px;
+}
+
+img{
+  float:right;
+  height: 100px;
+}
+
+.head-bot{
+  position: fixed;
+}
+
+span{
+  display: block;
+  font-size: 22px;
+  font-weight: blod;
+  color:coral;
+}
